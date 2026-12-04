@@ -91,6 +91,8 @@ Use the free architecture and code in this repository without purchasing any too
 
 For freelancer client intake and quoting, see [CleanQuote Client Onboarding & Offline Quote Builder — $14.90](https://mhamedasskoure.gumroad.com/l/cleanquote-client-onboarding-kit?utm_source=github&utm_medium=organic&utm_campaign=zero_cost_client_onboarding_20261124) (one-time digital files; separate from the free project).
 
+For the next step after a qualified inquiry, the separate optional [CleanQuote Estimation System — offline Excel estimator and proposal templates](https://mhamedasskoure.gumroad.com/l/hblauc?utm_source=github&utm_medium=affiliate_guide&utm_campaign=cleanquote_estimation_20261204) helps prepare a project estimate and written scope. It is a paid download, not a funnel automation or a guarantee of client conversion.
+
 If you build Python-powered LLM workflows, the separate [Agency Tech Master Bundle — $15.33 with EARLY30DEV (regular $21.90)](https://mhamedasskoure.gumroad.com/l/ktkuv/EARLY30DEV?utm_source=github&utm_medium=organic&utm_campaign=zero_cost_agency_bundle_20261124) combines example LLM failure-handling code with CleanQuote Estimation System. It is **not** a preconfigured systeme.io funnel.
 
 - **PostgreSQL technical services:** [PostgreSQL query-performance examples and audit](https://github.com/zongsm-cmyk/postgresql-query-optimization-benchmark).
