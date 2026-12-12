@@ -23,6 +23,18 @@ Sources reviewed December 12, 2026: [Systeme.io official pricing](https://system
 - Consider Leadpages Grow if you actively use its optimization and integration capabilities and can justify the incremental recurring fee.
 - At $99/month and $25 net contribution per incremental customer, the more expensive plan would need at least four additional customers per month just to cover that fee. This is arithmetic on illustrative assumptions, not a measured conversion lift.
 
-[Check your own requirements using the free plan-fit guide](https://askoure-systems.floot.app/guides/systeme-io-free-landing-page?src=landing_audit_plan_fit_20261212#plan-fit) or [visit Systeme.io (tracked affiliate link)](https://systeme.io/?sa=sa0284636962507f2a1b5beb2d42ca71bf15989a0b&tk=landing_audit_plan_fit_20261212).
+### Ready to choose? Take the next step
+
+**If you need one landing page today:** check your expected contact count, domain and follow-up rule against the current limits. If they fit, start with the free plan rather than committing to a recurring fee.
+
+**[Start with Systeme.io Free — check availability and current terms (affiliate link)](https://systeme.io/?sa=sa0284636962507f2a1b5beb2d42ca71bf15989a0b&tk=landing_audit_plan_fit_20261212)**
+
+Already need a paid feature? Confirm the lowest suitable tier on the [official pricing page](https://systeme.io/pricing/) before subscribing. Upgrade only for a documented requirement.
+
+**Not ready to choose?** [Use the free plan-fit checker and setup guide](https://askoure-systems.floot.app/guides/systeme-io-free-landing-page?src=landing_audit_plan_fit_20261212#plan-fit). No purchase is required.
+
+Before paying, verify your opt-in, thank-you page and follow-up with a consented test contact. Keep your current platform if it already meets your requirements.
+
+**Affiliate disclosure:** Askoure Systems may receive a commission on qualifying Systeme.io purchases at no extra cost to you. The recommendation is conditional on your requirements, not on making a purchase.
 
 [Read our public two-step funnel acceptance evidence](lead-capture-acceptance-evidence-2026-12-12.md). This comparison uses published specifications and a hypothetical purchase scenario. We have not performed a head-to-head conversion experiment or verified savings for a customer.
