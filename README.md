@@ -11,6 +11,9 @@ An open-source, zero-monthly-cost marketing automation architecture designed for
 
 ## Before buying a funnel subscription: plan-fit worksheet
 
+**[Systeme.io Free vs Leadpages Grow: one-page purchase comparison](docs/systeme-vs-leadpages-one-landing-page-2026-12-12.md)** — compare published subscription costs, one-domain requirements and the extra customers needed to justify a paid optimization plan. Affiliate links are disclosed in the comparison.
+
+
 Use this worksheet when quoting a client project or replacing an existing marketing subscription.
 
 | Requirement | Example: one client | Your expected usage |
