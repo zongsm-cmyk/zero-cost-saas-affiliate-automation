@@ -1,11 +1,33 @@
 # Zero-Cost SaaS Affiliate Automation Engine
 
 [![Automation](https://img.shields.io/badge/Stack-Webhook%20%2B%20Email%20Autoresponder-blue)](https://github.com/zongsm-cmyk/zero-cost-saas-affiliate-automation)
-[![Platform](https://img.shields.io/badge/Engine-Systeme.io-28a745)](https://systeme.io/?sa=sa02409744111320cf3e839e92fa07b489d81d4b)
+[![Platform](https://img.shields.io/badge/Engine-Systeme.io-28a745)](https://systeme.io/?sa=sa0284636962507f2a1b5beb2d42ca71bf15989a0b&tk=landing_audit_plan_fit_20261212)
 [![License](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
 [![FTC Compliant](https://img.shields.io/badge/Compliance-FTC%20Disclosed-success)](https://github.com/zongsm-cmyk/zero-cost-saas-affiliate-automation)
 
 An open-source, zero-monthly-cost marketing automation architecture designed for developers, technical creators, and digital product builders. Replaces expensive monthly subscriptions ($150+/mo for ClickFunnels, ActiveCampaign, or Teachable) with a clean, automated lead-capture, email-nurturing, and conversion funnel powered by **systeme.io**.
+
+---
+
+## Before buying a funnel subscription: plan-fit worksheet
+
+Use this worksheet when quoting a client project or replacing an existing marketing subscription.
+
+| Requirement | Example: one client | Your expected usage |
+|---|---:|---|
+| Contacts over the next 90 days | 300 | |
+| Funnels | 1 | |
+| Automation rules | 2 | |
+| Custom domains | 1 | |
+
+1. Compare all four requirements against the vendor's current limits, not just the advertised monthly price.
+2. Keep the existing platform if it covers the scope. Start with a free plan if it meets all requirements; upgrade only for a documented missing feature.
+3. Confirm who owns the subscription and pays renewals. Test the opt-in, thank-you page and promised follow-up before sending traffic.
+4. Record the final recurring charge separately from the one-time implementation fee. Example figures above are illustrative, not measured customer outcomes.
+
+**[Open the free plan-fit checker and independent setup guide](https://askoure-systems.floot.app/guides/systeme-io-free-landing-page?src=audit_plan_fit&utm_source=github&utm_medium=profile&utm_campaign=landing_audit_plan_fit_20261212#plan-fit)**. No signup is needed for the checker. Check current vendor pricing before subscribing.
+
+**Affiliate disclosure:** Askoure Systems may earn a commission on qualifying purchases through the referral links, at no extra cost to you. No purchase is required. [Visit Systeme.io through our tracked referral](https://systeme.io/?sa=sa0284636962507f2a1b5beb2d42ca71bf15989a0b&tk=landing_audit_plan_fit_20261212).
 
 ---
 
@@ -76,12 +98,12 @@ flowchart LR
 >  
 > With this 1-click template, your squeeze page, tag triggers, and 4-part email sequences deploy in under 3 minutes.  
 >  
-> 🔗 **[Import the Free Funnel Template on Systeme.io](https://systeme.io/?sa=sa02409744111320cf3e839e92fa07b489d81d4b)**  
+> 🔗 **[Import the Free Funnel Template on Systeme.io](https://systeme.io/?sa=sa0284636962507f2a1b5beb2d42ca71bf15989a0b&tk=landing_audit_plan_fit_20261212)**  
 
 ---
 
 ## ⚖️ FTC & Transparency Disclosure
-This repository contains affiliate referral links. If you register or purchase a paid plan through these links, we may receive a commission at no additional cost to you. We exclusively recommend platforms and tools that we actively test, deploy, and benchmark in production environments.
+This repository contains affiliate referral links. If you register or purchase a paid plan through these links, we may receive a commission at no additional cost to you. The architecture and examples are educational; they do not establish customer outcomes or verified savings. Confirm current plan limits and eligibility before purchase.
 
 ---
 
